@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta name="referrer" content="strict-origin-when-cross-origin"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>老師課表 - EngTech 小禾科技 Aclass4u</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        /* 美化老師名字的頁籤 */
+        .nav-tabs .nav-link {
+            color: #495057;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        .nav-tabs .nav-link.active {
+            color: #0d6efd; /* 標示目前點選的老師 */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-light border-bottom py-3 shadow-sm">
+        <div class="container d-flex flex-wrap justify-content-center">
+            <div class="d-flex gap-2">
+                <a href="index.html" class="btn btn-outline-primary">回首頁</a>
+                <a href="#" class="btn btn-outline-primary">查詢課表</a>
+                <a href="https://forms.gle/ckN23X8uxpTFXQzX7" class="btn btn-outline-primary">立即報名</a>
+                <a href="#" class="btn btn-primary">正在開課的課表</a> 
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5 text-center">
+        <h2 class="mb-5 fw-bold">各老師課表查詢</h2>
+        
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                
+                <ul class="nav nav-tabs justify-content-center mb-4" id="teacherTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="amy-tab" data-bs-toggle="tab" data-bs-target="#amy" type="button" role="tab" aria-selected="true">Amy 老師</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="jane-tab" data-bs-toggle="tab" data-bs-target="#jane" type="button" role="tab" aria-selected="false">Jane 老師</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="mike-tab" data-bs-toggle="tab" data-bs-target="#mike" type="button" role="tab" aria-selected="false">Mike 老師</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="cobe-tab" data-bs-toggle="tab" data-bs-target="#cobe" type="button" role="tab" aria-selected="false">Cobe 老師</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content" id="teacherTabsContent">
+                    
+                    <div class="tab-pane fade show active" id="amy" role="tabpanel" aria-labelledby="amy-tab">
+                        <div class="table-responsive shadow-sm rounded">
+                            <table class="table table-bordered table-hover align-middle mb-0">
+                                <thead class="table-primary fs-5">
+                                    <tr><th>時間 / 星期</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="fw-bold">18:00 - 19:30</td><td>初級會話</td><td></td><td>多益衝刺</td><td></td><td></td></tr>
+                                    <tr><td class="fw-bold">19:30 - 21:00</td><td></td><td>商用英文</td><td></td><td>初級會話</td><td></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="jane" role="tabpanel" aria-labelledby="jane-tab">
+                        <div class="table-responsive shadow-sm rounded">
+                            <table class="table table-bordered table-hover align-middle mb-0">
+                                <thead class="table-success fs-5">
+                                    <tr><th>時間 / 星期</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="fw-bold">14:00 - 15:30</td><td>雅思特訓</td><td></td><td></td><td>雅思特訓</td><td></td></tr>
+                                    <tr><td class="fw-bold">16:00 - 17:30</td><td></td><td>兒童美語</td><td></td><td></td><td>兒童美語</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="mike" role="tabpanel" aria-labelledby="mike-tab">
+                        <div class="table-responsive shadow-sm rounded">
+                            <table class="table table-bordered table-hover align-middle mb-0">
+                                <thead class="table-warning fs-5">
+                                    <tr><th>時間 / 星期</th><th>一</th><th>二</th><th>三</th><th>四</th><th>四</th><th>五</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="fw-bold">18:30 - 20:00</td><td></td><td>文法解析</td><td></td><td></td><td></td></tr>
+                                    <tr><td class="fw-bold">20:00 - 21:30</td><td>新聞英語</td><td></td><td>新聞英語</td><td></td><td></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="cobe" role="tabpanel" aria-labelledby="cobe-tab">
+                        <div class="table-responsive shadow-sm rounded">
+                            <table class="table table-bordered table-hover align-middle mb-0">
+                                <thead class="table-info fs-5">
+                                    <tr><th>時間 / 星期</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="fw-bold">10:00 - 12:00</td><td></td><td></td><td></td><td>一對一專班</td><td></td></tr>
+                                    <tr><td class="fw-bold">13:00 - 15:00</td><td>寫作工坊</td><td></td><td>寫作工坊</td><td></td><td></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div> </div>
+        </div>    
+        
+        <p class="fs-5 text-muted mb-3">找到適合您的課程了嗎？名額有限，請盡快報名！</p>
+        <a href="https://forms.gle/ckN23X8uxpTFXQzX7" target="_blank" class="btn btn-danger btn-lg px-5 py-3 fw-bold fs-4 shadow">
+            立即報名
+        </a>
+    </main> 
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto w-100">
+        <div class="container-fluid px-0">
+            <h5 class="mb-3">聯絡我們</h5>
+            <ul class="list-unstyled mb-0 fs-5">
+                <li>Line ID: <span class="text-warning">＠858dksdg</span></li>
+                <li>E-mail: <a href="mailto:mavisgi004@gmail.com" class="text-warning text-decoration-none">mavisgi004@gmail.com</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta name="referrer" content="strict-origin-when-cross-origin"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngTech 小禾科技 Aclass4u - 首頁</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- 日本水彩畫風格專屬色系設定 --- */
+        :root {
+            --washi-bg: #fdfbf7;      /* 和紙米白 */
+            --sakura-pink: #f4c4c4;   /* 櫻花粉 */
+            --mizu-blue: #a8d0e6;     /* 水藍色 */
+            --sumi-ink: #3b5a6c;      /* 墨藍色 */
+            --text-main: #4a4a4a;     /* 柔和炭灰 */
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: 'Noto Serif TC', serif;
+            background-color: var(--washi-bg);
+            color: var(--text-main);
+            /* 背景水彩暈染 */
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(244, 196, 196, 0.15), transparent 30%),
+                radial-gradient(circle at 90% 80%, rgba(168, 208, 230, 0.15), transparent 30%);
+            background-attachment: fixed;
+        }
+
+        main { flex: 1; }
+
+        /* 水彩毛玻璃卡片 (用來裝影片) */
+        .watercolor-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(244, 196, 196, 0.3);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(168, 208, 230, 0.15);
+            padding: 25px; /* 影片外框的留白 */
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 頂部水彩線條裝飾 */
+        .watercolor-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--sakura-pink), var(--mizu-blue));
+            opacity: 0.8;
+        }
+
+        /* 標題設定 */
+        h2.main-title {
+            color: var(--sumi-ink);
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin-bottom: 30px;
+        }
+
+        /* 自訂水彩風報名按鈕 */
+        .btn-watercolor {
+            background: linear-gradient(135deg, var(--sakura-pink), #e8a5a5);
+            border: none;
+            color: white !important; /* 確保文字是白色的 */
+            border-radius: 30px;
+            padding: 12px 40px;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-watercolor:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(244, 196, 196, 0.6);
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-light border-bottom py-3 shadow-sm">
+        <div class="container d-flex flex-wrap justify-content-center">
+            <div class="d-flex gap-2">
+                <a href="#" class="btn btn-primary">回首頁</a> 
+                <a href="timetable.html" class="btn btn-outline-primary">查詢課表</a> 
+                <a href="book.html" class="btn btn-outline-primary">立即報名</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5 text-center">
+        
+        <h2 class="main-title">歡迎來到 EngTech 小禾科技</h2>
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8 col-lg-8">
+                <div class="watercolor-card"> 
+                    <div class="video-container rounded overflow-hidden"> 
+                        <iframe width="100%" height="420" src="https://www.youtube-nocookie.com/embed/LEU_0WNUxFM?si=oXt141QpkJmcW9qM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>       
+                    </div>
+                </div>
+            </div>
+        </div>    
+        
+        <a href="book.html" class="btn btn-watercolor btn-lg px-5 py-3 fw-bold shadow">
+            立即報名
+        </a>
+    </main> 
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto w-100">
+        <div class="container-fluid px-0">
+            <h5 class="mb-3">聯絡我們</h5>
+            <ul class="list-unstyled mb-0 fs-5">
+                <li>Line ID: <span class="text-warning">＠858dksdg</span></li>
+                <li>E-mail: <a href="mailto:mavisgi004@gmail.com" class="text-warning text-decoration-none">mavisgi004@gmail.com</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
